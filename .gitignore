@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+backend/.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+frontend/dist/
+
+# Browser and generated files
+backend/browser_screenshot.png
+playwright-report/
+test-results/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
